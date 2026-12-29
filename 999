@@ -1,0 +1,1 @@
+ local WindUI = loadstring(game:HttpGet("https://www.roblox.com/ar/games/92471937176589/Realistic-Morocco"))()
